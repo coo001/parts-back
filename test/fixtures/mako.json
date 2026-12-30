@@ -1,0 +1,336 @@
+{
+ "note": "Trimmed Firecrawl /v2/scrape response (json + short markdown excerpts) for tests.",
+ "data": {
+  "json": {
+   "kitName": "Mako Driver Kit - 64 Precision Bits",
+   "included": [
+    {
+     "name": "1/4\" to 4 mm Adapter",
+     "quantity": 1,
+     "quote": "1/4\" to 4 mm Adapter"
+    },
+    {
+     "name": "Flathead 1.0 mm",
+     "quantity": 1,
+     "quote": "Flathead 1.0 mm"
+    },
+    {
+     "name": "Flathead 1.5 mm",
+     "quantity": 1,
+     "quote": "Flathead 1.5 mm"
+    },
+    {
+     "name": "Flathead 2.0 mm",
+     "quantity": 1,
+     "quote": "Flathead 2.0 mm"
+    },
+    {
+     "name": "Flathead 2.5 mm",
+     "quantity": 1,
+     "quote": "Flathead 2.5 mm"
+    },
+    {
+     "name": "Flathead 3.0 mm",
+     "quantity": 1,
+     "quote": "Flathead 3.0 mm"
+    },
+    {
+     "name": "Flathead 4.0 mm",
+     "quantity": 1,
+     "quote": "Flathead 4.0 mm"
+    },
+    {
+     "name": "Gamebit 3.8 mm",
+     "quantity": 1,
+     "quote": "Gamebit 3.8 mm"
+    },
+    {
+     "name": "Gamebit 4.5 mm",
+     "quantity": 1,
+     "quote": "Gamebit 4.5 mm"
+    },
+    {
+     "name": "Hex 0.7 mm",
+     "quantity": 1,
+     "quote": "Hex 0.7 mm"
+    },
+    {
+     "name": "Hex 0.9 mm",
+     "quantity": 1,
+     "quote": "Hex 0.9 mm"
+    },
+    {
+     "name": "Hex 1.3 mm",
+     "quantity": 1,
+     "quote": "Hex 1.3 mm"
+    },
+    {
+     "name": "Hex 1.5 mm",
+     "quantity": 1,
+     "quote": "Hex 1.5 mm"
+    },
+    {
+     "name": "Hex 2.0 mm",
+     "quantity": 1,
+     "quote": "Hex 2.0 mm"
+    },
+    {
+     "name": "Hex 2.5 mm",
+     "quantity": 1,
+     "quote": "Hex 2.5 mm"
+    },
+    {
+     "name": "Hex 3.0 mm",
+     "quantity": 1,
+     "quote": "Hex 3.0 mm"
+    },
+    {
+     "name": "Hex 3.5 mm",
+     "quantity": 1,
+     "quote": "Hex 3.5 mm"
+    },
+    {
+     "name": "Hex 4.0 mm",
+     "quantity": 1,
+     "quote": "Hex 4.0 mm"
+    },
+    {
+     "name": "Hex 4.5 mm",
+     "quantity": 1,
+     "quote": "Hex 4.5 mm"
+    },
+    {
+     "name": "Hex 5.0 mm",
+     "quantity": 1,
+     "quote": "Hex 5.0 mm"
+    },
+    {
+     "name": "iPhone Standoff",
+     "quantity": 1,
+     "quote": "iPhone Standoff"
+    },
+    {
+     "name": "JIS 0",
+     "quantity": 1,
+     "quote": "JIS 0"
+    },
+    {
+     "name": "JIS 00",
+     "quantity": 1,
+     "quote": "JIS 00"
+    },
+    {
+     "name": "JIS 000",
+     "quantity": 1,
+     "quote": "JIS 000"
+    },
+    {
+     "name": "JIS 1",
+     "quantity": 1,
+     "quote": "JIS 1"
+    },
+    {
+     "name": "Magnetic Pickup",
+     "quantity": 1,
+     "quote": "Magnetic Pickup"
+    },
+    {
+     "name": "Nut Driver 2.5 mm",
+     "quantity": 1,
+     "quote": "Nut Driver 2.5 mm"
+    },
+    {
+     "name": "Nut Driver 3.0 mm",
+     "quantity": 1,
+     "quote": "Nut Driver 3.0 mm"
+    },
+    {
+     "name": "Nut Driver 3.5 mm",
+     "quantity": 1,
+     "quote": "Nut Driver 3.5 mm"
+    },
+    {
+     "name": "Nut Driver 4.0 mm",
+     "quantity": 1,
+     "quote": "Nut Driver 4.0 mm"
+    },
+    {
+     "name": "Nut Driver 5.0 mm",
+     "quantity": 1,
+     "quote": "Nut Driver 5.0 mm"
+    },
+    {
+     "name": "Nut Driver 5.5 mm",
+     "quantity": 1,
+     "quote": "Nut Driver 5.5 mm"
+    },
+    {
+     "name": "Oval Drive",
+     "quantity": 1,
+     "quote": "Oval Drive"
+    },
+    {
+     "name": "Pentalobe P2",
+     "quantity": 1,
+     "quote": "Pentalobe P2"
+    },
+    {
+     "name": "Pentalobe P5",
+     "quantity": 1,
+     "quote": "Pentalobe P5"
+    },
+    {
+     "name": "Pentalobe P6",
+     "quantity": 1,
+     "quote": "Pentalobe P6"
+    },
+    {
+     "name": "Phillips #0",
+     "quantity": 1,
+     "quote": "Phillips #0"
+    },
+    {
+     "name": "Phillips #00",
+     "quantity": 1,
+     "quote": "Phillips #00"
+    },
+    {
+     "name": "Phillips #000",
+     "quantity": 1,
+     "quote": "Phillips #000"
+    },
+    {
+     "name": "Phillips #1",
+     "quantity": 1,
+     "quote": "Phillips #1"
+    },
+    {
+     "name": "Phillips #2",
+     "quantity": 1,
+     "quote": "Phillips #2"
+    },
+    {
+     "name": "SIM Eject",
+     "quantity": 1,
+     "quote": "SIM Eject"
+    },
+    {
+     "name": "Spanner 6.0",
+     "quantity": 1,
+     "quote": "Spanner 6.0"
+    },
+    {
+     "name": "Spanner 8.0",
+     "quantity": 1,
+     "quote": "Spanner 8.0"
+    },
+    {
+     "name": "Square #1",
+     "quantity": 1,
+     "quote": "Square #1"
+    },
+    {
+     "name": "Square #2",
+     "quantity": 1,
+     "quote": "Square #2"
+    },
+    {
+     "name": "TORX® T2",
+     "quantity": 1,
+     "quote": "TORX® T2"
+    },
+    {
+     "name": "TORX® T3",
+     "quantity": 1,
+     "quote": "TORX® T3"
+    },
+    {
+     "name": "TORX® T4",
+     "quantity": 1,
+     "quote": "TORX® T4"
+    },
+    {
+     "name": "TORX® T5",
+     "quantity": 1,
+     "quote": "TORX® T5"
+    },
+    {
+     "name": "TORX® Security TR6",
+     "quantity": 1,
+     "quote": "TORX® Security TR6"
+    },
+    {
+     "name": "TORX® Security TR7",
+     "quantity": 1,
+     "quote": "TORX® Security TR7"
+    },
+    {
+     "name": "TORX® Security TR8",
+     "quantity": 1,
+     "quote": "TORX® Security TR8"
+    },
+    {
+     "name": "TORX® Security TR9",
+     "quantity": 1,
+     "quote": "TORX® Security TR9"
+    },
+    {
+     "name": "TORX® Security TR10",
+     "quantity": 1,
+     "quote": "TORX® Security TR10"
+    },
+    {
+     "name": "TORX® Security TR15",
+     "quantity": 1,
+     "quote": "TORX® Security TR15"
+    },
+    {
+     "name": "TORX® Security TR20",
+     "quantity": 1,
+     "quote": "TORX® Security TR20"
+    },
+    {
+     "name": "TORX® Security TR25",
+     "quantity": 1,
+     "quote": "TORX® Security TR25"
+    },
+    {
+     "name": "Tri-point Y000",
+     "quantity": 1,
+     "quote": "Tri-point Y000"
+    },
+    {
+     "name": "Tri-point Y00",
+     "quantity": 1,
+     "quote": "Tri-point Y00"
+    },
+    {
+     "name": "Tri-point Y0",
+     "quantity": 1,
+     "quote": "Tri-point Y0"
+    },
+    {
+     "name": "Tri-point Y1",
+     "quantity": 1,
+     "quote": "Tri-point Y1"
+    },
+    {
+     "name": "Triangle 2",
+     "quantity": 1,
+     "quote": "Triangle 2"
+    },
+    {
+     "name": "Triangle 3",
+     "quantity": 1,
+     "quote": "Triangle 3"
+    }
+   ]
+  },
+  "markdown": "Kit Contents\n\n[Lifetime Guarantee](https://www.ifixit.com/Info/US_Guarantee)\n\nCalifornia Residents: Prop 65 WARNING\n\n## Bits for Every Thing\n\n![](https://ifixit-strapi-uploads.s3.us-east-1.amazonaws.com/driver_adapter_272a3e84b6.svg)\n\n1/4\"\n\n1\n\n×\n\n1/4\" to 4 mm Adapter\n\n![](https://ifixit-strapi-uploads.s3.us-east-1.amazonaws.com/flathead_7a1a1c39e8.svg)\n\n4 mm\n\n6\n\n×\n\nFlathead\n\n1.0 mm\n\n1.5 mm\n\n2.0 mm\n\n2.5 mm\n\n3.0 mm\n\n4.0 mm\n\n![](https://ifixit-strapi-uploads.s3.us-east-1.amazonaws.com/gamebit_b771c96986.svg)\n\n4 mm\n\n2\n\n×\n\nGamebit\n\n3.8 mm\n\n4.5 mm\n\n![](https://ifixit-strapi-uploads.s3.us-east-1.amazonaws.com/hex_84f31144e6.svg)\n\n4 mm\n\n11\n\n×\n\nHex\n\n0.7 mm\n\n0.9 mm\n\n1.3 mm\n\n1.5 mm\n\n2.0 mm\n\n2.5 mm\n\n3.0 mm\n\n3.5 mm\n\n4.0 mm\n\n4.5 mm\n\n5.0 mm\n\n![](https://ifixit-strapi-uploads.s3.us-east-1.amazonaws.com/iphone_standoff_a01936",
+  "metadata": {
+   "title": "iFixit Mako Driver Kit: Precision Screwdriver Bit Set for Electronics",
+   "sourceURL": "https://www.ifixit.com/products/mako-driver-kit-64-precision-bits",
+   "statusCode": 200
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "note": "Trimmed Firecrawl /v2/scrape response (json + short markdown excerpts) for tests.",
+ "data": {
+  "json": {
+   "kitName": "20V MAX* Compact Drill/Driver Kit with (2) Batteries",
+   "included": [
+    {
+     "name": "20V MAX* batteries",
+     "quantity": 2,
+     "quote": "this kit includes (2) 20V MAX* batteries"
+    },
+    {
+     "name": "charger",
+     "quantity": 1,
+     "quote": "this kit includes (2) 20V MAX* batteries, a charger"
+    },
+    {
+     "name": "durable storage bag",
+     "quantity": 1,
+     "quote": "a durable storage bag for portability"
+    }
+   ]
+  },
+  "markdown": "e motor and a 2-speed transmission, this drill delivers up to 300 UWO for a wide range of applications. For convenience this kit includes (2) 20V MAX\\* batteries, a charger, and a durable storage bag for portability.\n\n### Features\n\n### Specifications\n\n### Includes\n\n### Warranty\n\n### Services\n\n\\\\* \\\\* Maximum initial battery voltage (measured without a workload) is 20 volts. Nominal voltage is 18.\n\n## Downloads and manuals\n\n[Instruction Manual, Type 2\\\n\\\nN457137\\_DCD771.pdf\\\n\\\nPDF](https://assets.dewalt.com/GLOBALBOM/QU/DCD771C2/2/Instruction_Manual/EN/N457137_DCD771.pdf) [Exploded Diagram, Type 2\\\n\\\nEA024800.gif\\\n\\\nGIF](https://assets.dewalt.com/GLOBALBOM/QU/DCD771C2/2/Exploded_Diagram/EN/EA024800.gif)\n\n## Related products & accessories\n\n[![A DEWALT branded screwdriver bit set in a hard plastic case, featurin",
+  "metadata": {
+   "title": "20V MAX* Compact Drill/Driver Kit with (2) Batteries",
+   "sourceURL": "https://www.dewalt.com/product/dcd771c2/20v-max-12-cordless-drill-driver-kit-compact",
+   "statusCode": 200
+  }
+ }
+}
