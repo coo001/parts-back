@@ -1,0 +1,27 @@
+{
+  "name": "parts-back",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4321 --strictPort",
+    "build": "vite build",
+    "test": "node --test test/*.test.mjs && vitest run",
+    "test:unit": "node --test test/*.test.mjs",
+    "test:convex": "vitest run",
+    "typecheck": "tsc -p convex --noEmit",
+    "seed:build": "node scripts/make-seed.mts"
+  },
+  "dependencies": {
+    "convex": "latest",
+    "lit-html": "^3.3.3",
+    "qrcode-generator": "^2.0.4"
+  },
+  "devDependencies": {
+    "@edge-runtime/vm": "^5.0.0",
+    "convex-test": "^0.0.76",
+    "typescript": "^7.1.2",
+    "vite": "latest",
+    "vitest": "^5.1.2"
+  }
+}
